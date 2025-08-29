@@ -6,7 +6,7 @@
 define("SMTP_HOST", "smtp.gmail.com");  // Gmail SMTP
 define("SMTP_PORT", 587);               // Gmail Port
 define("SMTP_USERNAME", "mohamedmushraf48@gmail.com");  // Your Gmail ID
-define("SMTP_PASSWORD", "vpjjryqgrshbqbgn");            // Your Gmail App Password
+define("SMTP_PASSWORD", "password");            // Your Gmail App Password
 define("SMTP_SECURE", "tls");           // Encryption method (TLS/SSL)
 
 // Default From & To Emails
