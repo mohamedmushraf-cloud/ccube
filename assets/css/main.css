@@ -1,0 +1,37 @@
+/* Container for the logo */
+.logo {
+  display: flex;
+  align-items: center; /* vertically center if text exists */
+  justify-content: flex-start; /* align to left */
+  position: absolute; /* fix it to the corner */
+  top: 0;
+  left: 10px;
+  padding: 5px; /* optional spacing from edges */
+  z-index: 1000; /* make sure it’s above other elements */
+}
+
+/* Size only the image */
+.logo-img {
+  width: 80px;
+  height: auto;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+/* Glitter effect on hover */
+.logo:hover .logo-img {
+  filter: drop-shadow(0 0 5px gold) drop-shadow(0 0 10px orange);
+  animation: glitter 1.5s infinite alternate;
+}
+
+@keyframes glitter {
+  0% {
+    filter: drop-shadow(0 0 5px gold) drop-shadow(0 0 10px orange);
+  }
+  50% {
+    filter: drop-shadow(0 0 15px gold) drop-shadow(0 0 20px orange);
+  }
+  100% {
+    filter: drop-shadow(0 0 5px gold) drop-shadow(0 0 10px orange);
+  }
+}
